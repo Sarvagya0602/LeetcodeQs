@@ -226,6 +226,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
@@ -429,6 +430,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0061-rotate-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
@@ -490,6 +492,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0148-sort-list) |
 ## Monotonic Stack
 |  |
@@ -498,6 +501,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0743-network-delay-time](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -588,4 +592,8 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0322-coin-change) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
