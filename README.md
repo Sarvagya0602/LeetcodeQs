@@ -136,6 +136,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0728-self-dividing-numbers](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1137-n-th-tribonacci-number) |
+| [1486-xor-operation-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1486-xor-operation-in-an-array) |
 | [2485-find-the-pivot-integer](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2485-find-the-pivot-integer) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -289,6 +290,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0943-find-the-shortest-superstring) |
 | [0980-unique-paths-iii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0980-unique-paths-iii) |
+| [1486-xor-operation-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1486-xor-operation-in-an-array) |
 ## String
 |  |
 | ------- |
