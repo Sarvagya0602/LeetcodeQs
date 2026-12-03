@@ -58,6 +58,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0746-min-cost-climbing-stairs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0860-lemonade-change) |
+| [0867-transpose-matrix](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0922-sort-array-by-parity-ii) |
@@ -161,6 +162,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0695-max-area-of-island](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0867-transpose-matrix) |
 | [0980-unique-paths-iii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0980-unique-paths-iii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -255,6 +257,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0067-add-binary](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0412-fizz-buzz) |
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0867-transpose-matrix) |
 | [4020-elevator-requests-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/4020-elevator-requests-i) |
 ## Binary Search
 |  |
