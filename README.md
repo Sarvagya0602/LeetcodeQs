@@ -122,6 +122,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0905-sort-array-by-parity](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0922-sort-array-by-parity-ii) |
 | [2000-reverse-prefix-of-word](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2000-reverse-prefix-of-word) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -324,6 +325,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
