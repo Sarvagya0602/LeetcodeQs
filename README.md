@@ -64,6 +64,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0922-sort-array-by-parity-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0922-sort-array-by-parity-ii) |
 | [0943-find-the-shortest-superstring](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0943-find-the-shortest-superstring) |
 | [0980-unique-paths-iii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0980-unique-paths-iii) |
+| [1046-last-stone-weight](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1046-last-stone-weight) |
 | [1200-minimum-absolute-difference](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1200-minimum-absolute-difference) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1480-running-sum-of-1d-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1480-running-sum-of-1d-array) |
@@ -524,6 +525,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0743-network-delay-time](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1046-last-stone-weight](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1046-last-stone-weight) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Quickselect
 |  |
