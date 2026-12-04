@@ -84,6 +84,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0041-first-missing-positive) |
 | [0142-linked-list-cycle-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0142-linked-list-cycle-ii) |
@@ -299,6 +300,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -607,4 +609,8 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0023-merge-k-sorted-lists) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
