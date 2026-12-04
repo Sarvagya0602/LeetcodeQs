@@ -177,6 +177,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0605-can-place-flowers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0646-maximum-length-of-pair-chain) |
+| [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0860-lemonade-change) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -202,6 +203,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0435-non-overlapping-intervals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0646-maximum-length-of-pair-chain) |
+| [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0847-shortest-path-visiting-all-nodes) |
@@ -313,6 +315,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0392-is-subsequence](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0412-fizz-buzz) |
+| [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0680-valid-palindrome-ii) |
 | [0943-find-the-shortest-superstring](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0943-find-the-shortest-superstring) |
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
@@ -468,6 +471,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0042-trapping-rain-water](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0042-trapping-rain-water) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2000-reverse-prefix-of-word) |
 ## Minimax
@@ -529,6 +533,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0020-valid-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
 ## Memoization
 |  |
