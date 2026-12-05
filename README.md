@@ -36,6 +36,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0130-surrounded-regions](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0130-surrounded-regions) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0152-maximum-product-subarray) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0198-house-robber) |
@@ -275,6 +276,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0240-search-a-2d-matrix-ii) |
 ## Quicksort
 |  |
