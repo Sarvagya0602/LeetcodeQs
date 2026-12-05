@@ -148,6 +148,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1137-n-th-tribonacci-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1137-n-th-tribonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1486-xor-operation-in-an-array) |
 | [2485-find-the-pivot-integer](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2485-find-the-pivot-integer) |
+| [3360-stone-removal-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -269,6 +270,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1920-build-array-from-permutation) |
+| [3360-stone-removal-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4020-elevator-requests-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/4020-elevator-requests-i) |
 ## Binary Search
