@@ -266,6 +266,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1920-build-array-from-permutation) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4020-elevator-requests-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/4020-elevator-requests-i) |
 ## Binary Search
 |  |
@@ -327,6 +328,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
@@ -481,6 +483,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2000-reverse-prefix-of-word) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Minimax
 |  |
 | ------- |
