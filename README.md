@@ -140,6 +140,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0189-rotate-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0202-happy-number) |
 | [0343-integer-break](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0343-integer-break) |
+| [0371-sum-of-two-integers](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0509-fibonacci-number) |
@@ -307,6 +308,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | ------- |
 | [0067-add-binary](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0078-subsets) |
+| [0371-sum-of-two-integers](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0371-sum-of-two-integers) |
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0943-find-the-shortest-superstring) |
