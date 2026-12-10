@@ -151,6 +151,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1486-xor-operation-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1486-xor-operation-in-an-array) |
 | [2485-find-the-pivot-integer](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3360-stone-removal-game) |
+| [3536-maximum-product-of-two-digits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -240,6 +241,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0922-sort-array-by-parity-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0922-sort-array-by-parity-ii) |
 | [1200-minimum-absolute-difference](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1200-minimum-absolute-difference) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
+| [3536-maximum-product-of-two-digits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
 |  |
