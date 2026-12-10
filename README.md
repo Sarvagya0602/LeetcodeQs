@@ -37,6 +37,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0164-maximum-gap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0198-house-robber) |
@@ -231,6 +232,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0075-sort-colors](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0229-majority-element-ii) |
@@ -657,4 +659,16 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0003-longest-substring-without-repeating-characters) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
