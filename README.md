@@ -368,6 +368,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0965-univalued-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0965-univalued-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2331-evaluate-boolean-binary-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -436,6 +437,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -453,6 +455,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Recursion
 |  |
 | ------- |
