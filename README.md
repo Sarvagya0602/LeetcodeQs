@@ -58,6 +58,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0646-maximum-length-of-pair-chain](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0646-maximum-length-of-pair-chain) |
 | [0695-max-area-of-island](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0695-max-area-of-island) |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0746-min-cost-climbing-stairs) |
@@ -104,6 +105,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3731-find-missing-elements) |
 ## Two Pointers
@@ -499,6 +501,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0142-linked-list-cycle-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0148-sort-list) |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Newton's Method
 |  |
@@ -553,6 +556,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -689,4 +693,5 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
