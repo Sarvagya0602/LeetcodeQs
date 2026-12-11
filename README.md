@@ -370,6 +370,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0547-number-of-provinces](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0733-flood-fill) |
@@ -397,6 +398,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0733-flood-fill) |
@@ -448,6 +450,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0965-univalued-binary-tree) |
@@ -468,6 +471,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0257-binary-tree-paths](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0617-merge-two-binary-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0965-univalued-binary-tree) |
