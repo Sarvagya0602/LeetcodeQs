@@ -106,6 +106,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
+| [0771-jewels-and-stones](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0771-jewels-and-stones) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3731-find-missing-elements) |
 ## Two Pointers
@@ -345,6 +346,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0412-fizz-buzz](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0680-valid-palindrome-ii) |
+| [0771-jewels-and-stones](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0771-jewels-and-stones) |
 | [0943-find-the-shortest-superstring](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0943-find-the-shortest-superstring) |
 | [1021-remove-outermost-parentheses](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2000-reverse-prefix-of-word) |
