@@ -65,6 +65,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0867-transpose-matrix) |
+| [0875-koko-eating-bananas](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0922-sort-array-by-parity-ii) |
@@ -295,6 +296,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0069-sqrtx](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0240-search-a-2d-matrix-ii) |
+| [0875-koko-eating-bananas](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0875-koko-eating-bananas) |
 ## Quicksort
 |  |
 | ------- |
