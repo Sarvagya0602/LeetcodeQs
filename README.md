@@ -267,6 +267,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
@@ -327,6 +328,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | ------- |
 | [0067-add-binary](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0078-subsets) |
+| [0190-reverse-bits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0190-reverse-bits) |
 | [0371-sum-of-two-integers](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0371-sum-of-two-integers) |
 | [0832-flipping-an-image](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0832-flipping-an-image) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0847-shortest-path-visiting-all-nodes) |
