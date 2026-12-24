@@ -49,6 +49,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0283-move-zeroes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0322-coin-change) |
+| [0349-intersection-of-two-arrays](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0349-intersection-of-two-arrays) |
 | [0419-battleships-in-a-board](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0419-battleships-in-a-board) |
 | [0435-non-overlapping-intervals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -103,6 +104,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0169-majority-element](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0229-majority-element-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -130,6 +132,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0189-rotate-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0392-is-subsequence) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0680-valid-palindrome-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0680-valid-palindrome-ii) |
@@ -248,6 +251,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0169-majority-element](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0229-majority-element-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0646-maximum-length-of-pair-chain) |
@@ -300,6 +304,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0069-sqrtx](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0240-search-a-2d-matrix-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0875-koko-eating-bananas) |
 ## Quicksort
 |  |
