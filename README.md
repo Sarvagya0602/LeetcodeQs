@@ -151,6 +151,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0172-factorial-trailing-zeroes](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0343-integer-break) |
 | [0371-sum-of-two-integers](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0412-fizz-buzz) |
@@ -708,4 +709,8 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | ------- |
 | [0705-design-hashset](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0706-design-hashmap) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
