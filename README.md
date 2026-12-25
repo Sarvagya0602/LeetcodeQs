@@ -164,6 +164,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0877-stone-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1137-n-th-tribonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1486-xor-operation-in-an-array) |
+| [2119-a-number-after-a-double-reversal](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2119-a-number-after-a-double-reversal) |
 | [2485-find-the-pivot-integer](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3536-maximum-product-of-two-digits) |
