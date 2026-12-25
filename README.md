@@ -258,6 +258,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0905-sort-array-by-parity](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0922-sort-array-by-parity-ii) |
 | [1200-minimum-absolute-difference](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1200-minimum-absolute-difference) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3536-maximum-product-of-two-digits) |
@@ -393,6 +394,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0886-possible-bipartition](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0886-possible-bipartition) |
 | [0938-range-sum-of-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0965-univalued-binary-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -466,6 +468,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0965-univalued-binary-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -487,6 +490,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0965-univalued-binary-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -537,6 +541,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0938-range-sum-of-bst) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Stack
 |  |
 | ------- |
