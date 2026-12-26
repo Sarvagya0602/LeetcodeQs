@@ -89,6 +89,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3875-construct-uniform-parity-array-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3903-smallest-stable-index-i) |
@@ -113,6 +114,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [0771-jewels-and-stones](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/0771-jewels-and-stones) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -264,6 +266,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -298,6 +301,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [1920-build-array-from-permutation](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/1920-build-array-from-permutation) |
 | [3360-stone-removal-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3842-toggle-light-bulbs) |
 | [4020-elevator-requests-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/4020-elevator-requests-i) |
 ## Binary Search
 |  |
