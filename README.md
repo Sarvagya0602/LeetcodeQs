@@ -176,6 +176,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [3870-count-commas-in-range](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -302,6 +303,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [3360-stone-removal-game](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/4020-elevator-requests-i) |
 ## Binary Search
 |  |
@@ -371,6 +373,7 @@ This is a collection of LeetCode questions to ace the coding interview! - Create
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Sarvagya0602/LeetcodeQs/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
